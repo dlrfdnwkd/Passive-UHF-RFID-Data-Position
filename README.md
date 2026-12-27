@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="RFID 위치 추정. 신호 세기를 비교해 태그의 위치 어림. Java · KNN · GNN" width="100%">
+</picture>
+
 # RFID 신호로 위치 추정하기
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
